@@ -1,0 +1,1 @@
+#performing all the operations on stack.using push(),pop(),top(),size() isempty(),isfull() functions.

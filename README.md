@@ -9,7 +9,8 @@ A collection of Data Structures and Algorithms (DSA) practice programs implement
 | [`binarysearch.cpp`](./binarysearch.cpp) | Searching | Iterative binary search on a sorted integer array |
 | [`linearsearch.cpp`](./linearsearch.cpp) | Searching | Linear search on an integer array |
 | [`stack.cpp`](./stack.cpp) | Stack | Array-based stack demonstrating LIFO push and pop operations |
-| [`stack2.cpp`](./stack2.cpp) | Stack | Starter template / work in progress |
+| [`stack2.cpp`](./stack2.cpp) | Stack | C++ STL `std::stack` example demonstrating `push`, `top`, `size`, and `pop` |
+| [`stack3.cpp`](./stack3.cpp) | Stack | Work in progress — stack operations (`push`, `pop`, `top`, `size`, `isEmpty`, `isFull`) |
 
 ## How to Compile and Run
 
@@ -31,5 +32,6 @@ DSA SERIES/
 ├── binarysearch.cpp
 ├── linearsearch.cpp
 ├── stack.cpp
-└── stack2.cpp
+├── stack2.cpp
+└── stack3.cpp
 ```

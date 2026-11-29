@@ -9,6 +9,7 @@ A collection of Data Structures and Algorithms (DSA) practice programs implement
 | [`binarysearch.cpp`](./binarysearch.cpp) | Searching | Iterative binary search on a sorted integer array |
 | [`bubblesort.cpp`](./bubblesort.cpp) | Sorting | Bubble sort on an integer array in ascending order |
 | [`linearsearch.cpp`](./linearsearch.cpp) | Searching | Linear search on an integer array |
+| [`linkedlist1.cpp`](./linkedlist1.cpp) | Linked List | Singly linked list creation and traversal |
 | [`queue.cpp`](./queue.cpp) | Queue | Array-based queue demonstrating enqueue and dequeue operations |
 | [`stack.cpp`](./stack.cpp) | Stack | Array-based stack demonstrating LIFO push and pop operations |
 | [`stack2.cpp`](./stack2.cpp) | Stack | C++ STL `std::stack` example demonstrating `push`, `top`, `size`, and `pop` |
@@ -35,6 +36,7 @@ DSA SERIES/
 ├── binarysearch.cpp
 ├── bubblesort.cpp
 ├── linearsearch.cpp
+├── linkedlist1.cpp
 ├── queue.cpp
 ├── stack.cpp
 ├── stack2.cpp
